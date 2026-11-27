@@ -264,6 +264,74 @@ body{
   line-height:1.6;
   overflow-wrap:anywhere;
 }
+/* AI RESPONSE TOOLBAR */
+.message-toolbar{
+ display:flex;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:8px;
+ margin-top:12px;
+ padding-top:8px;
+ position:relative;
+}
+
+.tool-btn{
+ background:transparent;
+ color:#b4b4b4;
+ border:0;
+ border-radius:8px;
+ padding:7px 10px;
+ font-size:13px;
+ cursor:pointer;
+ transition:.2s;
+}
+
+.tool-btn:hover{
+ background:#303030;
+ color:#fff;
+}
+
+.message-menu{
+ position:absolute;
+ left:0;
+ bottom:40px;
+ z-index:100;
+ min-width:150px;
+ padding:6px;
+ background:#252525;
+ border:1px solid #444;
+ border-radius:12px;
+ box-shadow:0 5px 20px rgba(0,0,0,.4);
+}
+
+.message-menu[hidden]{
+ display:none;
+}
+
+.message-menu button{
+ display:block;
+ width:100%;
+ padding:10px;
+ color:#fff;
+ background:transparent;
+ border:0;
+ border-radius:7px;
+ text-align:left;
+ cursor:pointer;
+}
+
+.message-menu button:hover{
+ background:#383838;
+}
+
+.copy-btn{
+ background:#333;
+ color:#fff;
+ border:0;
+ border-radius:6px;
+ padding:5px 9px;
+ cursor:pointer;
+}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js"></script>
