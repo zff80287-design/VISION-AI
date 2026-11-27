@@ -249,20 +249,19 @@ body{
     width:100% !important;
   }
 }
-/* Small user message bubble */
 .msg.user,
 .user{
-  max-width:75%;
+  display:block;
   width:fit-content;
-  margin-left:auto;
-  margin-right:0;
-  padding:10px 15px;
-  border:1px solid #2563eb;
-  border-radius:18px;
-  background:#172554;
+  max-width:80%;
+  margin:12px 0 12px auto;
+  padding:10px 16px;
+  background:#303030;
   color:#ffffff;
+  border:none;
+  border-radius:20px;
   font-size:15px;
-  line-height:1.5;
+  line-height:1.6;
   overflow-wrap:anywhere;
 }
 </style>
