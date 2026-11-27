@@ -249,6 +249,22 @@ body{
     width:100% !important;
   }
 }
+/* Small user message bubble */
+.msg.user,
+.user{
+  max-width:75%;
+  width:fit-content;
+  margin-left:auto;
+  margin-right:0;
+  padding:10px 15px;
+  border:1px solid #2563eb;
+  border-radius:18px;
+  background:#172554;
+  color:#ffffff;
+  font-size:15px;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js"></script>
