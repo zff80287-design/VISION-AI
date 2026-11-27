@@ -256,7 +256,7 @@ body{
   max-width:80%;
   margin:12px 0 12px auto;
   padding:10px 16px;
-  background:#303030;
+  background:#424242;
   color:#ffffff;
   border:none;
   border-radius:20px;
