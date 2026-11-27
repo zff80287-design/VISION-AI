@@ -481,15 +481,17 @@ answer.innerHTML = DOMPurify.sanitize(marked.parse(reply));
 
 answer.querySelectorAll('pre code').forEach(code=>{
  const pre=code.parentElement;
- const button=document.createElement('button');
- button.textContent='Copy';
- button.className='copy-btn';
- button.onclick=()=>{
-  navigator.clipboard.writeText(code.textContent);
-  button.textContent='Copied!';
-  setTimeout(()=>button.textContent='Copy',1500);
+ const copyButton=document.createElement('button');
+ copyButton.textContent='Copy';
+ copyButton.className='copy-btn';
+
+ copyButton.onclick=async()=>{
+  await navigator.clipboard.writeText(code.textContent);
+  copyButton.textContent='Copied!';
+  setTimeout(()=>copyButton.textContent='Copy',1500);
  };
- pre.appendChild(button);
+
+ pre.appendChild(copyButton);
 });
   history.push({role:'assistant',text:reply});
 
