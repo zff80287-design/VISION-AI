@@ -100,6 +100,155 @@ border-radius:50%;width:42px;height:42px;font-size:22px;cursor:pointer}
 .main{min-width:0}
 .messages{padding:12px}
 }
+/* VISION AI PREMIUM RESPONSIVE DESIGN */
+body{
+  height:100vh;
+  height:100dvh;
+  overflow:hidden;
+}
+
+.sidebar{
+  flex-shrink:0;
+  border-right:1px solid var(--border);
+}
+
+.sidebtn{
+  transition:background .2s ease, transform .2s ease;
+}
+
+.sidebtn:active{
+  transform:scale(.97);
+}
+
+.top{
+  align-items:center;
+  flex-shrink:0;
+}
+
+.messages{
+  min-height:0;
+  scroll-behavior:smooth;
+}
+
+.inputbox{
+  box-shadow:0 8px 30px rgba(0,0,0,.22);
+}
+
+.send{
+  flex-shrink:0;
+  transition:transform .2s ease;
+}
+
+.send:hover{
+  transform:scale(1.06);
+}
+
+#photoStudio{
+  width:calc(100% - 32px);
+  overflow-y:auto;
+}
+
+@media(max-width:650px){
+  body{
+    flex-direction:column;
+    height:100dvh;
+    overflow:hidden;
+  }
+
+  .sidebar{
+    width:100%;
+    min-height:auto;
+    padding:10px;
+    flex-direction:row;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:5px;
+    border-right:0;
+    border-bottom:1px solid var(--border);
+  }
+
+  .brand{
+    width:100%;
+    font-size:21px;
+    margin:3px 5px 7px;
+  }
+
+  .sidebtn{
+    font-size:12px;
+    padding:9px 10px;
+    white-space:nowrap;
+  }
+
+  .bottomside{
+    margin-top:0;
+    display:contents;
+  }
+
+  .bottomside > div{
+    display:none;
+  }
+
+  .main{
+    flex:1;
+    width:100%;
+    min-height:0;
+  }
+
+  .top{
+    height:52px;
+    padding:14px;
+  }
+
+  .messages{
+    padding:12px;
+    min-height:0;
+  }
+
+  .msg{
+    padding:12px;
+    margin:9px 0;
+    font-size:15px;
+  }
+
+  .user{
+    margin-left:5%;
+  }
+
+  .bot{
+    margin-right:2%;
+  }
+
+  .bottom{
+    padding:8px 10px 12px;
+  }
+
+  .inputbox{
+    width:100%;
+    padding:7px;
+    border-radius:22px;
+  }
+
+  textarea{
+    font-size:16px;
+    padding:9px;
+    min-width:0;
+  }
+
+  .hint{
+    font-size:10px;
+    padding:0 5px;
+  }
+
+  #photoStudio{
+    width:calc(100% - 20px);
+    margin:10px auto !important;
+    padding:14px !important;
+  }
+
+  #photoStudio textarea{
+    width:100% !important;
+  }
+}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js"></script>
