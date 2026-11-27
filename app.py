@@ -315,14 +315,20 @@ VISION Company
 </div>
 
 <div class="bottom">
-<div class="inputbox">
-<textarea id="question" rows="1"
-placeholder="VISION AI से कुछ भी पूछें..."
-onkeydown="handleKey(event)"
-oninput="this.style.height='48px';this.style.height=Math.min(this.scrollHeight,180)+'px'"></textarea>
-<button class="send" id="send" onclick="sendMessage()">↑</button>
-</div>
-<div class="hint">VISION AI can make mistakes. Please verify important information.</div>
+  <div class="inputbox">
+    <button class="plus" onclick="openPhotoStudio()">+</button>
+
+    <textarea id="question" rows="1"
+      placeholder="Ask VISION AI..."
+      onkeydown="handleKey(event)"
+      oninput="this.style.height='48px';this.style.height=Math.min(this.scrollHeight,180)+'px'"></textarea>
+
+    <button class="send" id="send" onclick="sendMessage()">↑</button>
+  </div>
+
+  <div class="hint">
+    VISION AI can make mistakes. Please verify important information.
+  </div>
 </div>
 </main>
 
