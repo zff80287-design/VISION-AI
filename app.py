@@ -158,7 +158,7 @@ onkeydown="handleKey(event)"
 oninput="this.style.height='48px';this.style.height=Math.min(this.scrollHeight,180)+'px'"></textarea>
 <button class="send" id="send" onclick="sendMessage()">↑</button>
 </div>
-<div class="hint">VISION AI गलतियाँ कर सकता है। जरूरी जानकारी जाँच लें।</div>
+<div class="hint">VISION AI can make mistakes. Please verify important information.</div>
 </div>
 </main>
 
